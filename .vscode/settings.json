@@ -1,0 +1,14 @@
+{
+  "harper.path": "harper-ls",
+  "harper.linters": {
+    "SpellCheck": true,
+    "SpelledNumbers": false,
+    "AnA": true,
+    "SentenceCapitalization": true,
+    "RepeatedWords": true
+  },
+  "harper-ls": {
+    "dialect": "American",
+    "workspaceDictPath": ".harper-dictionary.txt"
+  }
+}

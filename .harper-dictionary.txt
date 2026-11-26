@@ -1,0 +1,27 @@
+# Harper Project Dictionary
+# One word per line (case-sensitive)
+Antigravity
+Automattic
+CLI
+GraphQL
+Jekyll
+LSP
+OAuth
+OpenAPI
+Optimizely
+RESTful
+Substack
+VSCode
+WebAssembly
+WASM
+auth
+docstring
+docstrings
+frontend
+linters
+linter
+regex
+subagent
+subagents
+workflow
+workflows
